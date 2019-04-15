@@ -45,15 +45,25 @@ git checkout releases
 
 * Replace all files with the contents of `/dist/build` directory created from `master`
 * Commit and push to remote
-* tag the releases branch with the format `npm-[version]`
+* Tag the releases branch with the format `npm-[version]`
 
 ```shell
 git tag npm-2.0.10
 git push --tags
 ```
 
-## Publish the Package with the Microsoft npmjs Account
+## Publish the Package 
 
-* Follow the steps at https://docs.opensource.microsoft.com/releasing/build-your-project.html#npm
-  * Basically just send the email they want and wait a little while
-  * Include the npmjs.org user ids of all contributors: brndkfr, hamletdrc, dmanesku, joshuakgoldberg
+Run publishing from the `releases` branch as well.
+
+If this is a *beta* package, use:
+
+```shell
+npm publish --tag beta
+```
+
+If this is not, use:
+
+```shell
+npm publish
+```
