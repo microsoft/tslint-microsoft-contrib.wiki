@@ -27,7 +27,7 @@ git push --tags
 ```
 
 * Create [release](https://github.com/Microsoft/tslint-microsoft-contrib/releases) for newly pushed tag
-* Increase the version number in package.json and README.md to the next minor version and push
+* Increase the version number in package.json and README.md to the next patch version and push
 
 ## Prepare the tslint-microsoft-contrib releases branch
 
